@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jesus' Words by Topic</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app" aria-labelledby="app-title">
+      <header class="hero">
+        <p class="eyebrow">For Mom 💛</p>
+        <h1 id="app-title">Jesus' Words by Topic</h1>
+        <p class="intro">
+          Choose a topic to see verses where Jesus speaks about it.
+          <span class="translation-note"
+            >Translation label currently set to NIV (please adjust if you meant
+            NIrV/NIVSB).</span
+          >
+        </p>
+      </header>
+
+      <section aria-labelledby="topics-title" class="topics-section">
+        <h2 id="topics-title">Topics</h2>
+        <div id="topic-grid" class="topic-grid" role="list"></div>
+      </section>
+
+      <section aria-live="polite" aria-labelledby="verses-title" class="verses-section">
+        <h2 id="verses-title">Verses</h2>
+        <p id="verses-helper">Select a topic above to load verses.</p>
+        <ul id="verse-list" class="verse-list"></ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
