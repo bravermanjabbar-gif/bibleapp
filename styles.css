@@ -1,0 +1,135 @@
+:root {
+  --bg: #fff8f1;
+  --surface: #ffffff;
+  --surface-alt: #fff0e0;
+  --text: #2e2a26;
+  --muted: #6a625b;
+  --accent: #db7b4c;
+  --accent-strong: #bf5c2c;
+  --border: #efddcd;
+  --radius: 16px;
+  --shadow: 0 10px 30px rgba(70, 45, 25, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Atkinson Hyperlegible", "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at top right, #ffe7d1, var(--bg));
+  line-height: 1.5;
+}
+
+.app {
+  width: min(980px, calc(100% - 2rem));
+  margin: 2rem auto;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.hero,
+.topics-section,
+.verses-section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.25rem;
+}
+
+.eyebrow {
+  display: inline-block;
+  margin: 0;
+  font-weight: 700;
+  color: var(--accent-strong);
+}
+
+h1,
+h2 {
+  margin: 0.35rem 0 0.75rem;
+}
+
+.intro {
+  margin: 0;
+  color: var(--muted);
+}
+
+.translation-note {
+  display: inline-block;
+  margin-top: 0.4rem;
+}
+
+.topic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 0.75rem;
+}
+
+.topic-btn {
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface-alt);
+  color: var(--text);
+  font: inherit;
+  font-weight: 700;
+  text-align: left;
+  padding: 0.9rem 1rem;
+  cursor: pointer;
+  transition: transform 0.12s ease, border-color 0.12s ease, background 0.12s ease;
+}
+
+.topic-btn:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}
+
+.topic-btn:focus-visible {
+  outline: 3px solid #8fd4ff;
+  outline-offset: 2px;
+}
+
+.topic-btn[aria-pressed="true"] {
+  border-color: var(--accent-strong);
+  background: #ffe2cc;
+}
+
+#verses-helper {
+  margin-top: 0;
+  color: var(--muted);
+}
+
+.verse-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.8rem;
+}
+
+.verse {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.85rem;
+  background: #fff;
+}
+
+.verse blockquote {
+  margin: 0;
+}
+
+.verse cite {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-style: normal;
+  font-weight: 700;
+  color: var(--accent-strong);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .topic-btn {
+    transition: none;
+  }
+}
