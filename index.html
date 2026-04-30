@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Persian Vocabulary Study</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Persian Vocabulary Study</h1>
+      <p class="subtitle">Practice Persian (Farsi) words with flashcards and quick quizzes.</p>
+
+      <section class="card" aria-live="polite">
+        <p class="label">English</p>
+        <p id="englishWord" class="word">Hello</p>
+
+        <p class="label">Persian</p>
+        <p id="persianWord" class="word persian">سلام</p>
+
+        <div class="actions">
+          <button id="showBtn">Hide Persian</button>
+          <button id="nextBtn">Next Word</button>
+        </div>
+      </section>
+
+      <section class="quiz">
+        <h2>Mini Quiz</h2>
+        <p>What is the Persian word for <strong id="quizEnglish">book</strong>?</p>
+        <input id="quizInput" type="text" placeholder="Type Persian here" />
+        <button id="checkBtn">Check Answer</button>
+        <p id="feedback"></p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
